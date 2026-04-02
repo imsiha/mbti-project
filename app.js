@@ -23,7 +23,7 @@ const questions = [
     {
         question: "여행 계획을 세울 때 나는?",
         answers: [
-            { text: "분 단위로 일정을 짠다", type: "J" },
+            { text: "시간 단위로 일정을 짠다", type: "J" },
             { text: "대충 정하고 즉흥적으로 다닌다", type: "P" }
         ]
     },
@@ -31,7 +31,7 @@ const questions = [
         question: "계획이 틀어졌다. 나는?",
         answers: [
             { text: "스트레스를 받는다", type: "J" },
-            { text: "괜찮다. 다른 걸 시도한다", type: "P" }
+            { text: "그럴 수 있다고 생각한다", type: "P" }
         ]
     },
     {
